@@ -1,5 +1,7 @@
 # CNFX DC Quad Driver 1
 
+*2026-11-22 - 2026-11-24*
+
 Quad 5V DC motor driver for the cnfx series with four H-bridge channels, CAN interface, 5V 4A input efuse and RGB status LED.
 
 Documentation: [Valrobotik Docs](https://docs.valrobotik.fr/sdl/architecture/cnfx-dc-quad-drv-1)
@@ -12,6 +14,10 @@ Documentation: [Valrobotik Docs](https://docs.valrobotik.fr/sdl/architecture/cnf
 - TPS259472A (5A input eFuse)
 - 4x DRV8837 (integrated H-bridge)
 - WS2812B (RGB addressable LED)
+
+## Related repositories
+
+- [Valrobotik/cnfx-motor-lib](https://github.com/Valrobotik/cnfx-motor-lib) (CNFX motor firmware/library)
 
 ## Top preview
 
